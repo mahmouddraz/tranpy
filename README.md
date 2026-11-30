@@ -13,30 +13,6 @@ pip install tranpy-ai
 Optional extras: `andes` (time-domain simulation), `pandapower`, `powsybl` (power flow),
 `boosting`, `neural`, `explain`, `plot`, `parquet`, `persistence` (pretrained models), or `all`. Requires Python 3.11 or newer.
 
-## Where to find what
-
-| I want to ... | Go to |
-|---|---|
-| use a test system or the German grid case | `tranpy.grids` |
-| download a published dataset or pretrained model | `tranpy.datasets` |
-| run a power flow or a time-domain simulation | `tranpy.solvers` |
-| assess transient stability, classical or machine learning | `tranpy.stability.transient` |
-| train, evaluate and explain models with shared protocols | `tranpy.core` |
-
-```
-tranpy/
-  grids/       test systems, German case, grid tables, case building
-  datasets/    published datasets, pretrained models, signal names
-  solvers/     dynamics (ANDES, PowerFactory, mock), powerflow (pandapower, pypowsybl)
-  stability/
-    transient/ scenarios, direct methods (EAC, SIME, PEBS, CCT), learn (features, windows, early prediction)
-  core/        splits, metrics, evaluation, explanation, model registry, benchmark, tuning
-  resources/   bundled data files only (snapshots, cases, neighbour data)
-```
-
-The German grid builder lives in `src/gridbuilder/` in this repository. It is not part of the
-installed package; it rebuilds the German model from its sources.
-
 ## Get started
 
 ```python
