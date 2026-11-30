@@ -11,7 +11,7 @@ pip install tranpy-ai
 ```
 
 Optional extras: `andes` (time-domain simulation), `pandapower`, `powsybl` (power flow),
-`boosting`, `neural`, `explain`, `plot`, `parquet`, or `all`. Requires Python 3.11 or newer.
+`boosting`, `neural`, `explain`, `plot`, `parquet`, `persistence` (pretrained models), or `all`. Requires Python 3.11 or newer.
 
 ## Where to find what
 
