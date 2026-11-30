@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments and caches
+.venv/
+venv/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+mlflow.db
+
+# Secrets
+.env
+.env.*
+*.env
+
+# Outputs and local data
+outputs/
+release/
+examples/**/outputs/
+examples/**/results/
+/data/
+*.pickle
+*.pkl
+
+# Local material, not published
+scripts/
+research/
+papers/
+docs/
+apps/
+adrc/
+infra/
+databricks/
+.databricks/
+.claude/
+.agents/
+skills/
+AGENTS.md
+CLAUDE.md
+PUBLISHING.md
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
